@@ -4,7 +4,7 @@ Minha configuração NixOS com flakes, no padrão dendrítico (flake-parts + imp
 
 ![screenshot](assets/screenshot.png)
 
-## O que tem aqui
+## Composição
 
 - **Compositor:** river-classic
 - **Barra e launcher:** Waybar e bemenu
@@ -25,7 +25,7 @@ Os módulos ficam em `modules/`, separados por assunto:
 | `files`, `editors` | gerenciador de arquivos e editores |
 | `dev`, `gaming`, `apps` | ferramentas, jogos e programas |
 
-## Como usar
+## how to use
 
 ```bash
 git clone https://github.com/XInel-s/My-dendritic-NixOS.git
