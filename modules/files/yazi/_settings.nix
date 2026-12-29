@@ -1,0 +1,26 @@
+{
+  mgr = {
+    ratio = [ 1 3 4 ];
+    sort_by = "natural";
+    sort_dir_first = true;
+    sort_sensitive = false;
+    linemode = "size";
+    show_hidden = false;
+    show_symlink = true;
+    scrolloff = 5;
+  };
+
+  preview = {
+    wrap = "no";
+    tab_size = 2;
+    max_width = 1000;
+    max_height = 1000;
+    image_filter = "triangle";
+    image_quality = 75;
+  };
+
+  plugin.prepend_fetchers = [
+    { id = "git"; group = "git"; url = "*"; run = "git"; }
+    { id = "git"; group = "git"; url = "*/"; run = "git"; }
+  ];
+}
