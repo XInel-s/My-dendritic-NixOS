@@ -20,9 +20,9 @@ Os módulos ficam em `modules/`, separados por assunto:
 |---|---|
 | `core` | base do sistema |
 | `hardware` | discos e dispositivos |
-| `desktop` | river, barra e launcher |
+| `desktop` | river, waybar e BeMenu |
 | `terminal`, `shell` | foot e fish |
-| `files`, `editors` | gerenciador de arquivos e editores |
+| `files`, `editors` | gerenciador de arquivos e text-editors |
 | `dev`, `gaming`, `apps` | ferramentas, jogos e programas |
 
 ## how to use
