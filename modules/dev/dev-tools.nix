@@ -11,9 +11,14 @@
     programs.git = {
       enable = true;
       settings.user = {
-        name = "nel";
+        name = "Guilherme";
         email = "guilherme2016pvh@gmail.com";
       };
+    };
+
+    programs.gh = {
+      enable = true;
+      settings.git_protocol = "https";
     };
   };
 }
