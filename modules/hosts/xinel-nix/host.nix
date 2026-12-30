@@ -30,7 +30,6 @@ in
             elyprism
             quadra
             spotify
-            parsec
             zathura
             mpv
             imv
